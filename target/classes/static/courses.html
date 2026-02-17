@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1> Student Management System</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="enrollments.html">Enrollments</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="page-header">
+            <h2>Course Management</h2>
+            <button class="btn btn-primary" onclick="openAddCourseModal()">➕ Add New Course</button>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Search by course name or code..." class="search-input">
+            <button class="btn btn-secondary" onclick="searchCourses()">Search</button>
+            <button class="btn btn-secondary" onclick="loadCourses()">Reset</button>
+        </div>
+
+        <!-- Courses Table -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Credits</th>
+                        <th>Instructor</th>
+                        <th>Max Capacity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="coursesTable">
+                    <tr>
+                        <td colspan="7" class="loading">Loading courses...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Add/Edit Course Modal -->
+    <div id="courseModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Add New Course</h3>
+                <button class="close-btn" onclick="closeCourseModal()">&times;</button>
+            </div>
+            <form id="courseForm" onsubmit="saveCourse(event)">
+                <div class="form-group">
+                    <label for="courseId">Course ID:</label>
+                    <input type="text" id="courseId" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="courseCode">Course Code: <span class="required">*</span></label>
+                    <input type="text" id="courseCode" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="courseName">Course Name: <span class="required">*</span></label>
+                    <input type="text" id="courseName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="courseDescription">Description:</label>
+                    <textarea id="courseDescription" rows="3"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="courseCredits">Credits: <span class="required">*</span></label>
+                        <input type="number" id="courseCredits" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="courseMaxCapacity">Max Capacity:</label>
+                        <input type="number" id="courseMaxCapacity" min="1">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="courseInstructor">Instructor: <span class="required">*</span></label>
+                    <input type="text" id="courseInstructor" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Course</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeCourseModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Student Management System | Wipro Capstone Project</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/courses.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+com\wipro\capstone\controller\StudentController.class
+com\wipro\capstone\repository\EnrollmentRepository.class
+com\wipro\capstone\controller\CourseController.class
+com\wipro\capstone\controller\EnrollmentController.class
+com\wipro\capstone\repository\CourseRepository.class
+com\wipro\capstone\repository\StudentRepository.class
+com\wipro\capstone\entity\Enrollment.class
+com\wipro\capstone\config\SecurityConfig.class
+com\wipro\capstone\CapstoneApplication.class
+com\wipro\capstone\entity\Course.class
+com\wipro\capstone\entity\Student.class
+com\wipro\capstone\config\CorsConfig.class

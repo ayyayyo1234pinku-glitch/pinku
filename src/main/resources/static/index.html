@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1> Student Management System</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Dashboard</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="enrollments.html">Enrollments</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Dashboard Header -->
+        <div class="dashboard-header">
+            <h2>Dashboard</h2>
+            <p>Welcome to the Student Management System</p>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-content">
+                    <h3>Total Students</h3>
+                    <p class="stat-number" id="totalStudents">0</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">📖</div>
+                <div class="stat-content">
+                    <h3>Total Courses</h3>
+                    <p class="stat-number" id="totalCourses">0</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-content">
+                    <h3>Total Enrollments</h3>
+                    <p class="stat-number" id="totalEnrollments">0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <h3>Quick Actions</h3>
+            <div class="action-buttons">
+                <a href="students.html" class="btn btn-primary">➕ Add Student</a>
+                <a href="courses.html" class="btn btn-primary">➕ Add Course</a>
+                <a href="enrollments.html" class="btn btn-primary">➕ New Enrollment</a>
+            </div>
+        </div>
+
+        <!-- Recent Activities -->
+        <div class="activities-section">
+            <h3>System Status</h3>
+            <div class="status-box">
+                <p>✅ <strong>API Status:</strong> <span id="apiStatus">Checking...</span></p>
+                <p>✅ <strong>Database:</strong> <span id="dbStatus">Checking...</span></p>
+                <p>✅ <strong>Server Time:</strong> <span id="serverTime"></span></p>
+            </div>
+        </div>
+
+        <!-- Information Section -->
+        <div class="info-section">
+            <h3>Features</h3>
+            <ul class="features-list">
+                <li>✓ Manage student records with full CRUD operations</li>
+                <li>✓ Create and manage courses with capacity tracking</li>
+                <li>✓ Enroll students in courses with grade tracking</li>
+                <li>✓ Real-time database synchronization</li>
+                <li>✓ Course capacity management</li>
+                <li>✓ Student progress tracking</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Student Management System | Wipro Capstone Project</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
